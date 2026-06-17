@@ -9,7 +9,6 @@ app.use(express.static("public"));
 
 app.get("/api/info", (req, res) => {
 
-```
 res.json({
     application: "DevOps Portfolio",
     environment: "Production",
@@ -17,14 +16,11 @@ res.json({
     status: "Healthy",
     timestamp: new Date()
 });
-```
 
 });
 
 app.listen(PORT, () => {
 
-```
 console.log(`Server running on port ${PORT}`);
-```
 
 });
